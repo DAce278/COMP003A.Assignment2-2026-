@@ -4,7 +4,19 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.Write("Enter first name: ");
+            string firstName = Console.ReadLine();
+
+            Console.Write("Enter last name: ");
+            string lastName = Console.ReadLine();
+
+            Console.Write("Enter number 1: ");
+            double num1 = double.Parse(Console.ReadLine());
+
+            Console.Write("Enter number 2: ");
+            double num2 = double.Parse(Console.ReadLine());
+
+
         }
     }
 }
