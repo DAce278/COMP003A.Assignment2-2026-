@@ -17,7 +17,7 @@
             double num2 = double.Parse(Console.ReadLine());
 
 
-            Console.WriteLine("Name Formats\n--------------------");
+            Console.WriteLine("\n\nName Formats\n--------------------");
 
             Console.WriteLine("Using concatenation: " + lastName + ", " + firstName);
             Console.WriteLine($"Using interpolation: {lastName}, {firstName}");
