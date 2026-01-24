@@ -32,6 +32,13 @@
             Console.WriteLine($"Quotient: {num1 / num2}");
 
 
+            Console.WriteLine("\n\n Comparisons\n----------------");
+
+            Console.WriteLine($"{num1} > {num2}: {num1 > num2}");
+            Console.WriteLine($"{num1} < {num2}: {num1 < num2}");
+            Console.WriteLine($"{num1} = {num2}: {num1 == num2}");
+
+
         }
     }
 }
