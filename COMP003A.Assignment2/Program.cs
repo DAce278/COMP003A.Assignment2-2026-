@@ -23,7 +23,13 @@
             Console.WriteLine($"Using interpolation: {lastName}, {firstName}");
 
 
+            Console.WriteLine("\n\nResults\n------------");
 
+            Console.WriteLine($"Sum: {num1 + num2}");
+            Console.WriteLine($"Average: {(num1 + num2) / 2}");
+            Console.WriteLine($"Difference: {num1 - num2}");
+            Console.WriteLine($"Product: {num1 * num2}");
+            Console.WriteLine($"Quotient: {num1 / num2}");
 
 
         }
